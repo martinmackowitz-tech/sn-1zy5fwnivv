@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>supernest Übersicht</title>
+<meta name="claude:search" content="Interne Übersichtsseite zu einem temporären Nest aus Holz und Lehm für biologische Vielfalt. Man scrollt durch Modellfotos, einen gezeichneten Lageplan mit Ortskarte, die Theateridee, Tiere, Programm und Fahrplan. Dunkelgrüne und lehmfarbene Bänder, wie eine Projekt-Microsite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--wald:#1e2a20;--nacht:#141c16;--salbei:#8f9c80;--blass:#c9cfbd;--papier:#eee9df;--lehm:#e7a978;--glut:#f3c79c;--tinte:#1b211c;--haus:#546050}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--wald);color:var(--papier);font:17px/1.55 Calibri,Carlito,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--glut)}
+h1,h2,h3{line-height:1.05;margin:0 0 .5em;font-weight:700}
+h1{font-size:clamp(44px,8vw,96px);letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em;max-width:66ch}
+figure{margin:0}
+.band{padding:clamp(36px,6vw,88px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hell{background:var(--papier);color:var(--tinte)}
+.hell a{color:#8a4a1f}
+.hell2{background:#e2dccf}
+.nacht{background:var(--nacht)}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.4;max-width:40ch}
+.klein{font-size:14px;opacity:.8}
+.se::after{content:"";display:inline-block;width:.55em;height:.55em;border:1.5px solid currentColor;border-radius:50%;margin-left:.35em;vertical-align:.1em;opacity:.8}
+/* Kopf */
+.vermerk{background:var(--lehm);color:var(--tinte);text-align:center;font-size:14px;padding:6px 16px}
+nav{position:sticky;top:0;z-index:5;background:rgba(20,28,22,.94);backdrop-filter:blur(6px)}
+nav .in{display:flex;gap:4px 18px;align-items:center;padding:10px max(5vw,16px);overflow-x:auto}
+nav b{margin-right:10px;font-size:19px;flex:none}
+nav a{flex:none}
+nav a{color:var(--blass);text-decoration:none;font-size:15px;white-space:nowrap;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--glut)}
+.held{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center}
+.fotos{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px;align-items:end}
+.fotos img{border-radius:4px;width:100%}
+.haupt img{aspect-ratio:1800/1198;object-fit:cover}
+.drauf img{aspect-ratio:1440/1520;object-fit:cover}
+figcaption{font-size:13px;color:var(--blass);margin-top:6px}
+.zahlen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(238,233,223,.18);margin-top:clamp(28px,4vw,48px);border-radius:4px;overflow:hidden}
+.zahlen div{background:var(--wald);padding:16px 18px}
+.zahlen b{display:block;font-size:clamp(26px,3.2vw,40px);color:var(--glut);line-height:1.1}
+.zahlen span{font-size:14px;color:var(--blass)}
+@media(max-width:760px){.held{grid-template-columns:1fr}.zahlen{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.galerie{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:clamp(28px,4vw,48px);padding-bottom:8px}
+.galerie img{flex:0 0 min(460px,82vw);scroll-snap-align:start;border-radius:3px;aspect-ratio:3/2;object-fit:cover}
+.startbild img{width:100%;max-height:88vh;object-fit:cover}
+.titel{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:end}
+.titel h1{margin:0}
+.titel .lead{max-width:52ch}
+@media(max-width:760px){.titel{grid-template-columns:1fr}}
+.bauinfo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:760px){.bauinfo{grid-template-columns:1fr}}
+.bauinfo figure img{border-radius:4px}
+.hell figcaption{color:#5b5f57}
+.hellf li{border-top-color:rgba(27,33,28,.2)}
+.fakten.hellf b{color:#8a4a1f}
+.mauer{display:grid;grid-template-columns:1fr;gap:16px;margin-top:28px}
+.mauer img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
+/* Ort */
+.ort{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:8px}
+.plan{background:var(--papier);border-radius:4px;overflow:hidden}
+.plan svg{display:block;width:100%;height:auto}
+.plan figcaption{color:var(--tinte);padding:8px 12px;margin:0}
+.karte{border-radius:4px;overflow:hidden;background:var(--papier)}
+.karte img{display:block;width:100%;height:auto}
+.karte figcaption{color:var(--tinte);padding:8px 12px;margin:0}
+.karte a{color:#8a4a1f}
+.fakten{list-style:none;padding:0;margin:0 0 20px}
+.fakten li{border-top:1px solid rgba(238,233,223,.25);padding:10px 0}
+.fakten b{color:var(--glut)}
+@media(max-width:860px){.ort{grid-template-columns:1fr}}
+.zeit{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0}
+.zeit li{border-top:3px solid var(--salbei);padding:12px 16px 12px 0}
+.zeit li.jetzt{border-color:var(--lehm)}
+.zeit b{display:block;font-size:24px;color:var(--glut)}
+.zeit span{font-size:15px;color:var(--blass)}
+/* Theater */
+.bild{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:clamp(16px,2vw,28px);margin-top:28px}
+.bild article{border-top:3px solid var(--tinte);padding-top:12px}
+.bild h3{margin-bottom:.3em}
+.bild p{margin:0}
+.abend{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding-bottom:6px}
+.abend figure{flex:0 0 min(320px,75vw);scroll-snap-align:start}
+.abend img{border-radius:3px}
+.abend figcaption{color:var(--tinte);font-size:15px}
+.abend figcaption b{display:block}
+/* Tiere */
+.tiere{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:rgba(238,233,223,.15);margin-top:24px;border-radius:4px;overflow:hidden}
+.tiere div{background:var(--nacht);padding:18px 20px}
+.tiere b{display:block;font-size:20px;color:var(--glut);margin-bottom:4px}
+.tiere div.fehlt{background:#2a1f18;grid-column:1/-1}
+.tiere div.fehlt b{color:var(--blass)}
+.hell-auf-dunkel article{border-top-color:var(--lehm)}
+.band.salbei{background:#aab1a1;color:var(--tinte)}
+.salbei .ebenen{display:block;width:min(100%,640px);height:auto;margin:28px auto 8px}
+.salbei .profil{margin:36px calc(-1*max(5vw,16px)) 0}.salbei .profil img{display:block;width:100%;height:auto}
+.salbei .profil figcaption{padding:8px max(5vw,16px) 0;font-size:15px}
+.satz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3vw,40px);margin:48px 0}
+.satz div{font-size:18px;line-height:1.35}.satz b{display:block;font-size:clamp(30px,4.4vw,52px);line-height:1.05;margin-bottom:6px}
+@media(max-width:760px){.satz{grid-template-columns:1fr}}
+.baum-zeile{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(18px,4vw,56px);align-items:center}
+.baum-zeile img{display:block;width:100%;height:auto;border-radius:4px}
+@media(max-width:700px){.baum-zeile{grid-template-columns:1fr}.baum-zeile img{max-width:340px;margin:0 auto}}
+.salbei .tun li{border-color:var(--tinte);color:var(--tinte)}
+.plaene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(14px,3vw,36px);align-items:end;margin-top:32px;background:#fff;padding:clamp(12px,2.5vw,28px);border-radius:4px}
+.plaene img{display:block;width:100%;height:auto}.plaene figcaption{font-size:13px;color:#6f6a60;margin-top:6px}
+@media(max-width:760px){.plaene{grid-template-columns:1fr}}
+.gross{font-size:clamp(26px,4vw,46px);line-height:1.15;font-weight:700;margin:18px 0 22px;max-width:22em}
+.dreiwort{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;padding:0;margin:0 0 10px;font-size:clamp(18px,2vw,22px);color:#8a4a1f}
+.dreiwort li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--lehm);margin-right:8px}
+.drei.zwei{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.drei.zwei{grid-template-columns:1fr}}
+.plan-archicad img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}
+/* Ort neu */
+.ort-bilder{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.5vw,32px);align-items:stretch;margin-top:8px}
+.ort-bilder figure{display:flex;flex-direction:column;background:var(--papier);border-radius:4px;overflow:hidden}
+.ort-bilder figure img{flex:1;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:0}
+.ort-bilder picture{flex:1;display:flex;background:#fff}
+.ort-bilder figcaption{color:var(--tinte);padding:8px 12px;margin:0;font-size:13px}
+.ort-fakten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0 28px;margin-top:28px}
+@media(max-width:760px){.ort-bilder{grid-template-columns:1fr}}
+/* Handy allgemein */
+@media(max-width:600px){
+ body{font-size:16px}
+ nav .in{gap:4px 14px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+ nav b{font-size:17px;margin-right:4px}
+ nav a{font-size:14px}
+ .vermerk{font-size:12px;padding:4px 12px}
+ .startbild img{aspect-ratio:4/5;max-height:none}
+ .folge .folge-buehne{padding-top:22px}
+ .folge .folge-text{min-height:0}
+ .folge .folge-bild{flex:1;display:flex;flex-direction:column;margin:16px calc(-1*max(5vw,16px)) 4px;min-height:0}
+ .folge .folge-fotos{flex:1;width:100%;aspect-ratio:auto;border-radius:0;min-height:0}
+ .zeit{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .zeit li{padding-right:10px}
+ .fahr b{font-size:19px}
+ .logos{gap:18px 28px}
+ .salbei .ebenen{width:100%}
+}
+/* PC: Bildfolge Text links, Foto rechts */
+@media(min-width:1000px){
+ .folge .folge-buehne{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:clamp(32px,4vw,64px);padding-top:clamp(20px,3vw,40px);padding-bottom:clamp(20px,3vw,40px)}
+ .folge .folge-text{min-height:0}
+ .folge .folge-text p{font-size:clamp(34px,3.6vw,56px)}
+ .folge .folge-bild{margin:0;width:100%}
+ .folge .folge-fotos{width:min(100%,calc(74svh*1.5))}
+}
+/* Ort mit Programm, Fahrplan, Kontakt */
+.teil{margin-top:clamp(56px,8vw,104px);padding-top:clamp(24px,3vw,36px);border-top:1px solid rgba(238,233,223,.25)}
+h2.unter{font-size:clamp(26px,3vw,38px)}
+#ort .drei article{border-top-color:var(--lehm)}
+#ort .drei .wann{color:var(--blass);opacity:1}
+.ort-bilder.ein{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}
+.ort-liste{margin:0}
+.ort-liste li:first-child{border-top:0;padding-top:0}
+@media(max-width:760px){.ort-bilder.ein{grid-template-columns:1fr}}
+.tun{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:16px 0 28px}
+.tun li{border:1px solid var(--lehm);color:var(--glut);border-radius:99px;padding:7px 16px;font-size:17px}
+.breit{margin-top:28px;border-radius:4px;background:#eee9df}
+/* Programm */
+.drei{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:20px}
+.drei article{border-top:3px solid var(--tinte);padding-top:12px}
+.drei .wann{font-size:14px;opacity:.7}
+@media(max-width:760px){.drei{grid-template-columns:1fr}}
+.gesch{display:grid;gap:0;margin-top:24px}
+.gesch article{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr) minmax(0,3fr);gap:20px;padding:16px 0;border-top:1px solid rgba(27,33,28,.25);align-items:baseline}
+.gesch article.top{border-top:3px solid var(--tinte)}
+.gesch h3{margin:0}
+.gesch .st{font-size:14px}
+.gesch .top .st{font-weight:700;color:#8a4a1f}
+@media(max-width:700px){.gesch article{grid-template-columns:1fr;gap:4px}}
+.warn{border-left:4px solid var(--lehm);padding:10px 16px;background:rgba(231,169,120,.25);margin-top:24px;max-width:70ch}
+/* Fahrplan */
+.fahr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:24px}
+.fahr div{border-top:6px solid var(--papier);padding:12px 16px 0 0}
+.fahr div:last-child{border-color:var(--lehm)}
+.fahr b{display:block;font-size:22px;color:var(--glut)}
+@media(max-width:760px){.fahr{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}}
+/* Bildfolge Architektur */
+.folge{background:var(--papier);color:var(--tinte);transition:background-color .9s ease}
+.folge.nacht{background:#1a221b}
+.folge-buehne{position:sticky;top:46px;height:calc(100svh - 46px);box-sizing:border-box;max-width:1340px;margin:0 auto;display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:clamp(28px,6vw,72px) max(5vw,16px) clamp(14px,3vw,36px)}
+.folge-text{min-height:5.6em}
+.folge-text p{margin:0;font-size:clamp(27px,5.6vw,62px);line-height:1.1;font-weight:700;letter-spacing:-.01em;color:#aaa293;transition:color .6s}
+.folge-text p.neu{color:var(--tinte)}
+.folge.nacht .folge-text p{color:#5f6b5a}
+.folge.nacht .folge-text p.neu{color:var(--glut)}
+.folge-bild{margin:0 0 6svh}
+@media (max-width:700px){.folge-buehne{justify-content:flex-start}.folge-bild{margin:auto calc(-1*max(5vw,16px))}.folge-bild figcaption{padding:0 max(5vw,16px)}}
+.folge-svg{width:100%;height:auto;display:block;max-height:58svh}
+.folge-bild figcaption{font-size:13px;color:#8d8779;margin-top:6px}
+.folge.nacht .folge-bild figcaption{color:#5f6b5a}
+
+.folge-svg .stamm{stroke:#1b211c}
+.folge-svg .erde{fill:#e9c7a3}.folge-svg .schicht{stroke:#c98a5a;stroke-width:1;opacity:.4}
+.folge-svg .fl-a{fill:#1e2a20}.folge-svg .fl-b{fill:#3c4f3a}.folge-svg .fl-f{fill:#2c3b2b}
+.folge.nacht .folge-svg .fl-a{fill:#33452f}.folge.nacht .folge-svg .fl-b{fill:#4e6446}.folge.nacht .folge-svg .fl-f{fill:#40553b}
+.folge.nacht .folge-svg .stamm{stroke:#c9cfbd}.folge.nacht .folge-svg .erde{fill:#6b5240}.folge.nacht .folge-svg .schicht{stroke:#2a211a}
+.folge-svg .erde,.folge-svg .schicht,.folge-svg .fl-a,.folge-svg .fl-b,.folge-svg .fl-f{transition:fill .9s,stroke .9s}
+.folge-fotos{position:relative;width:min(100%,calc(58svh*1.5));aspect-ratio:3/2;margin:0 auto;overflow:hidden;border-radius:4px}
+.folge-fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .9s ease}
+.folge-fotos img.aus{opacity:0}
+.folge-svg [data-ab]{transition:opacity .8s ease}
+.folge-svg .aus{opacity:0}
+.folge-svg .stapel{transition:opacity .8s ease,transform 1.8s ease-in}
+.folge-svg .stapel.weg{transform:translateX(980px)}
+.folge-svg .lamfeld{fill:#e6dece;transition:fill .9s}
+.folge.nacht .folge-svg .lamfeld{fill:#f1c48c}
+.folge-svg .nestloch{fill:#8a7553;transition:fill .9s}
+.folge.nacht .folge-svg .nestloch{fill:#f1c48c}
+.folge-schritt{height:90vh}
+@media (prefers-reduced-motion:reduce){.folge,.folge *{transition:none!important}}
+/* Kontakt */
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:22px 40px;margin:28px 0 8px}
+.logos img{height:30px;width:auto}
+.logos img.lsa{height:21px}
+.logos img.hilti{height:34px}
+.logos img.sg{height:26px}
+.logos.reihe2{margin-top:18px}
+.kontakt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 40px;margin-top:36px}
+.kontakt h3{color:var(--glut);font-size:17px;margin-bottom:.4em}
+.kontakt p{margin:0;font-size:16px;color:var(--blass)}
+.kontakt b{color:var(--papier);font-weight:700}
+footer{font-size:14px;color:var(--blass)}
+</style>
+</head>
+<body>
+
+<div class="vermerk">Arbeitsstand 21.12.2026 · intern · bitte noch nicht weitergeben oder veröffentlichen</div>
+
+<nav aria-label="Abschnitte"><div class="in">
+<b>supernest</b>
+<a href="#architektur">Architektur</a><a href="#vielfalt">Vielfalt</a><a href="#theater">Theater</a><a href="#ort">Ort</a>
+</div></nav>
+
+<header>
+<figure class="startbild"><img src="bilder/at_start.jpg" alt="Das Modell des supernest auf einem Tisch im dunklen Raum, seitlich von einem Scheinwerfer beleuchtet" width="2400" height="1597"></figure>
+<div class="band" style="padding-top:clamp(28px,4vw,56px)">
+<div class="in">
+<div class="titel">
+<h1>supernest</h1>
+<div>
+<p class="lead">Ein Nest aus Holz und Lehm, einen Sommer lang mitten in Schaan. An dem Ort, wo 1941 die Werkstatt der Brüder Hilti begann. Für alles, was kriecht, summt, wächst, und für die Menschen, die zuhören.</p>
+<p class="klein">Ein Vorhaben der Hilti Family Foundation mit dem earth HUB der Universität Liechtenstein. Entscheid im Stiftungsrat am 15. April 2027.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<section class="folge" id="architektur">
+<div class="folge-buehne">
+<div class="folge-text" id="ftext" aria-live="polite"></div>
+<figure class="folge-bild"><!--FOLGE-SVG--><div class="folge-fotos"><img data-ab="0" data-bis="1" src="bilder/folgeA1.jpg" alt="Modellfoto: Das Modell auf dem Tisch, von vorn" width="1500" height="1000"><img data-ab="1" data-bis="2" src="bilder/folgeA2.jpg" alt="Modellfoto: Auf Augenhöhe zwischen den Häusern" width="1500" height="1000" loading="lazy"><img data-ab="2" data-bis="3" src="bilder/folgeA3.jpg" alt="Modellfoto: Das Faltdach schräg von oben" width="1500" height="1000" loading="lazy"><img data-ab="3" data-bis="4" src="bilder/folgeA4.jpg" alt="Modellfoto: Nah: Stützen, Dachfalten, Baum" width="1500" height="1000" loading="lazy"></div><!--/FOLGE-SVG--><figcaption>Modellfotos: Antonia Trager, earth HUB, Dezember 2026.</figcaption></figure>
+</div>
+<div class="folge-schritte" aria-hidden="true"><div class="folge-schritt"></div><div class="folge-schritt"></div><div class="folge-schritt"></div><div class="folge-schritt"></div></div>
+</section>
+
+<section class="band hell" id="architektur-genau">
+<div class="in">
+<h2>Architektur auf Zeit</h2>
+<p class="gross">Sie kommt, passt sich dem Ort an und geht wieder.<br>Was bleibt, ist Sehnsucht.</p>
+<ul class="dreiwort"><li>kommen</li><li>anpassen</li><li>gehen</li></ul>
+<div class="plaene">
+<figure><img src="bilder/grundriss_271026.jpg" alt="Grundriss: Ring mit Stützen, Einbauten in der Mitte, Steg als Zugang, darüber das quadratische Dach gestrichelt" width="1500" height="1273" loading="lazy"><figcaption>Grundriss</figcaption></figure>
+<figure><img src="bilder/schnitt_271026.jpg" alt="Schnitt: Faltdach auf schlanken Stützen, Lamellen, Einbau in der Mitte, Gelände und Nachbarhäuser" width="2200" height="639" loading="lazy"><figcaption>Schnitt</figcaption></figure>
+</div>
+<p class="klein">Pläne: ArchiCAD-Stand supernest vom 27.10.2026, earth HUB.</p>
+</div>
+</section>
+
+<section class="band salbei" id="vielfalt">
+<div class="in">
+<h2>Vielfalt: alles hängt zusammen</h2>
+<p class="lead">In jeder Art, zwischen den Arten, in jedem Lebensraum. Und wir mittendrin.</p>
+<img class="ebenen" src="bilder/vielfalt_ebenen_v2.png" alt="Drei überlappende Flächen: Artenvielfalt, Ökosystem-Vielfalt, genetische Vielfalt" width="1080" height="845">
+<figure class="profil"><img src="bilder/vielfalt_profil_v2.jpg" alt="Gezeichnetes Profil von Liechtenstein, vom flachen Rheintal über Wald bis zum Gipfel" width="1600" height="875"><figcaption>Vom Rhein auf 430 m bis zum Grauspitz auf 2'599 m: auf kleinem Raum sehr viele Lebensräume.</figcaption></figure>
+<div class="satz">
+<div><b>3 von 4</b>Nutzpflanzen brauchen Bienen und andere Bestäuber.</div>
+<div><b>1 Teelöffel Erde</b>enthält mehr Leben, als Menschen auf der Erde wohnen.</div>
+<div><b>1 Million</b>Arten sind weltweit bedroht.</div>
+</div>
+<div class="baum-zeile">
+<img src="bilder/vielfalt_baum.jpg" alt="Gezeichneter Baum mit Wurzeln, Kreise zeigen, was zusammenhängt" width="660" height="985" loading="lazy">
+<div>
+<h3>Wer es versteht, kann es beeinflussen.</h3>
+<p class="lead">Im Garten, auf dem Balkon, im Dorf. Und einen Sommer lang im supernest: anschauen, mitmachen, lernen.</p>
+<ul class="tun">
+<li>Wiese statt Rasen</li><li>Ast- und Steinhaufen</li><li>Lehmpfütze</li><li>heimische Sträucher</li><li>nachts Licht aus</li><li>nicht alles aufräumen</li>
+</ul>
+</div>
+</div>
+<p class="klein" style="margin-top:28px">Grafiken: Prozessdokumentation Ort für biologische Vielfalt Liechtenstein, earth HUB, 2.11.2026. Zahlen: IPBES 2016 und 2019, USDA NRCS, Land Liechtenstein.</p>
+</div>
+</section>
+
+<section class="band hell" id="theater">
+<div class="in">
+<h2>Eine Bühne im Kreis</h2>
+<p class="lead">Ein runder Raum, rund neunzig Menschen im Kreis, die Mitte frei. Was hier gespielt wird, ist noch offen: Theater, Musik, Tanz, Film oder ein Gespräch. Sicher ist nur: Die Welt von draussen spielt mit, das Summen, das Rascheln, das Licht.</p>
+<div class="bild" id="bild"></div>
+<div class="abend" tabindex="0" aria-label="Ein Abend in sechs Bildern" id="abend"></div>
+<p class="klein" style="margin-top:8px">Wie ein Abend im Raum verlaufen kann, sechs Zeichnungen aus der Konzeptmappe. Seitlich scrollen.</p>
+</div>
+</section>
+
+<section class="band" id="ort">
+<div class="in">
+<h2>Der Ort: mitten in Schaan</h2>
+<div class="ort-bilder ein">
+<figure class="karte">
+<img src="bilder/karte_schaan.svg" alt="Karte von Schaan: vom Bahnhof Schaan-Vaduz rund 600 m zu Fuss bis zum supernest an der Ecke Landstrasse und Wiesengass, mit Rathaus, SAL, TAK und Kirche St. Laurentius">
+<figcaption>Vom Bahnhof Schaan-Vaduz rund 600 m zu Fuss, etwa 8 Minuten. Gezeichnet nach Daten von OpenStreetMap, Stand 20.12.2026.</figcaption>
+</figure>
+
+<ul class="fakten ort-liste">
+<li><b>Wo:</b> Baulücke im Ortskern von Schaan, Ecke Landstrasse und Wiesengass</li>
+<li><b>Grundstücke:</b> Nr. 265, 264 und 62, laut Ideenskizze Blätterdach</li>
+<li><b>Raum im Nest:</b> Ring mit 19,70 m Durchmesser, rund 305 m² Fläche innen, Platz für rund 90 Menschen im Kreis</li>
+<li><b>Gemeinde:</b> Schaan, Fürstentum Liechtenstein</li>
+<li><b>Geschichte:</b> Hier wurde 1941 die Hilti Maschinenbau OHG gegründet</li>
+</ul>
+</div>
+
+<p class="lead" style="margin-top:36px">Fünf Mann, eine Werkstatt, Schaan 1941. Daraus wurde eine Firma, die auf der ganzen Welt Dinge befestigt. An genau diesem Ort steht ein Sommer lang ein Nest, das selbst nur befestigt ist: jede Verbindung lösbar.</p>
+<ol class="zeit" id="zeit"></ol>
+<div class="teil" id="programm">
+<h2 class="unter">Am Tag offen, am Abend Theater</h2>
+<div class="drei zwei">
+<article><div class="wann">Tag · Di bis So</div><h3>Der Garten</h3><p>Aussen immer offen. Ausstellung, Rundgang, Gucklöcher, Schulklassen.</p></article>
+<article><div class="wann">Abend · rund 90 Gäste</div><h3>Die Bühne</h3><p>Ein Stück, das hier entsteht, mit Menschen aus der Region. Inhalt und Form sind noch offen.</p></article>
+
+</div>
+</div>
+<div class="teil" id="fahrplan">
+<h2 class="unter">Bis zum 15. April</h2>
+<div class="fahr">
+<div><b>Januar</b>Nestkreise: Austausch mit Partnern aus Kultur und Region</div>
+<div><b>Februar</b>Weitere Nestkreise, Mockup Nebel und Licht, erste Proben im Raum</div>
+<div><b>März</b>Pläne, Kosten, Betrieb</div>
+<div><b>15.4.2027</b>Entscheid Stiftungsrat</div>
+</div>
+<p class="lead" style="margin-top:20px">2027 wird geplant. Im Sommer 2028 steht das supernest in Schaan.</p>
+</div>
+<div class="teil" id="kontakt">
+<h2 class="unter">Kontakt und Kooperation</h2>
+<p class="lead">supernest ist ein Vorhaben der Hilti Family Foundation Liechtenstein, in Kooperation mit dem earth HUB an der Liechtenstein School of Architecture der Universität Liechtenstein.</p>
+<div class="logos">
+<img class="hilti" src="bilder/logo_hilti_foundation.png" alt="Hilti Foundation" width="626" height="184">
+<img src="bilder/logo_earthhub.png" alt="earth HUB" width="404" height="240">
+</div>
+<div class="logos reihe2">
+<img src="bilder/logo_uni.png" alt="Universität Liechtenstein" width="1559" height="240">
+<img class="lsa" src="bilder/logo_lsa.png" alt="LSA Liechtenstein School of Architecture" width="2067" height="200">
+<img class="sg" src="bilder/logo_supergut.png" alt="supergut" width="491" height="126">
+</div>
+<div class="kontakt">
+<div><h3>Kontakt</h3><p><b>Flurina Seger</b><br>Hilti Family Foundation Liechtenstein<br>Projektleitung Blätterdach</p><p style="margin-top:14px"><b>Martin Mackowitz</b><br>Leitung earth HUB<br><a href="mailto:martin.mackowitz@uni.li">martin.mackowitz@uni.li</a></p></div>
+<div><h3>Kooperation</h3><p>Hilti Family Foundation Liechtenstein<br>Feldkircher Strasse 100<br>9494 Schaan</p></div>
+<div><h3>Universität Liechtenstein</h3><p>earth HUB, Liechtenstein School of Architecture<br>Fürst-Franz-Josef-Strasse<br>9490 Vaduz</p></div>
+</div>
+</div>
+</div>
+</section>
+<footer class="band nacht">
+<div class="in">
+<p>Keine Kosten auf dieser Seite.</p>
+<p>supernest · earth HUB, Universität Liechtenstein · Stand 21.12.2026</p>
+</div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+
+
+
+const folgeText=[
+['Aus der Erde','entsteht ein Platz.'],
+['Darauf wird ein Nest gebaut.','Ein supernest.'],
+['Ein Flügel','legt sich schützend darüber,'],
+['damit der Zauber','von Tieren und Pflanzen','eine Bühne bekommt.']
+];
+(()=>{const fs=document.getElementById('architektur'),gs=[...fs.querySelectorAll('.folge-bild [data-ab]')],ft=document.getElementById('ftext');let alt=-1;
+const stufe=()=>{const r=fs.getBoundingClientRect(),lauf=Math.max(1,fs.offsetHeight-innerHeight),p=Math.min(1,Math.max(0,-r.top/lauf)),s=Math.min(folgeText.length-1,Math.floor(p*folgeText.length));if(s===alt)return;alt=s;
+gs.forEach(g=>{const ab=+g.dataset.ab,bis=g.dataset.bis===undefined?99:+g.dataset.bis;g.classList.toggle('aus',!(s>=ab&&s<bis))});
+fs.classList.toggle('nacht',s===3);
+const z=folgeText[s];ft.innerHTML=z.map((l,i)=>`<p class="neu">${esc(l)}</p>`).join('');};
+addEventListener('scroll',()=>requestAnimationFrame(stufe),{passive:true});addEventListener('resize',stufe);stufe();})();
+const zeit=[
+['1941','Eugen und Martin Hilti gründen in Schaan eine Werkstatt, fünf Mann'],
+['1948','Hilti wendet sich der Befestigungstechnik zu'],
+['1957','Das Bolzensetzgerät DX 100 kommt auf den Markt'],
+['2026','Blätterdach: Modell und Ausstellung im November'],
+['2027','15. April: Entscheid im Stiftungsrat'],
+['2028','Ein Sommer lang: das Nest auf dem Gründungsort','jetzt']
+];
+document.getElementById('zeit').innerHTML=zeit.map(([j,t,c])=>`<li class="${c||''}"><b>${esc(j)}</b><span>${esc(t)}</span></li>`).join('');
+
+const bild=[
+['Im Kreis','Niemand sitzt hinten. Die Bühne ist die Mitte, und die Mitte bleibt leer, bis etwas hineinkommt.'],
+['Echte Gäste','Eine Biologin, ein Kind, eine Hummel. Alle spielen sich selbst. Was schiefgeht, bleibt drin.'],
+['Draussen spielt mit','Keine Musik. Grillen, Regen, Wind, die Landstrasse. Was man hört, ist live oder vom Ort.'],
+['Nebel und Licht','Das Dach atmet Nebel, das Licht kommt von innen. Von der Strasse aus glüht das Nest.']
+];
+document.getElementById('bild').innerHTML=bild.map(([t,s])=>`<article><h3>${esc(t)}</h3><p>${esc(s)}</p></article>`).join('');
+
+const abend=[
+['abend1','Ankommen','Unter dem Dach sammeln sich die Leute, noch draussen.'],
+['abend2','Der Ring füllt sich','Alle sitzen am Rand. Die Mitte ist leer.'],
+['abend3','Alle mittendrin','Man steht auf, geht hinein, schaut durch die Gucklöcher.'],
+['abend4','Etwas beginnt','In der Mitte passiert etwas. Der Kreis zieht sich zusammen.'],
+['abend5','Dunkel','Das Licht geht. Jetzt hört man nur noch.'],
+['abend6','Das Nest glüht','Warmes Licht von innen. Draussen bleiben Passanten stehen.']
+];
+document.getElementById('abend').innerHTML=abend.map(([f,t,s])=>`<figure><img src="bilder/${f}.jpg" alt="${esc(t)}: ${esc(s)}" width="884" height="584" loading="lazy"><figcaption><b>${esc(t)}</b>${esc(s)}</figcaption></figure>`).join('');
+
+
+
+
+}
+</script>
+</body>
+</html>
