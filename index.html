@@ -163,6 +163,7 @@ h2.unter{font-size:clamp(26px,3vw,38px)}
 .ort-liste{margin:0}
 .ort-liste li:first-child{border-top:0;padding-top:0}
 @media(max-width:760px){.ort-bilder.ein{grid-template-columns:1fr}}
+.werden{font-size:clamp(17px,1.6vw,20px);color:var(--glut);font-style:italic;margin:4px 0 10px}
 .tun{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:16px 0 28px}
 .tun li{border:1px solid var(--lehm);color:var(--glut);border-radius:99px;padding:7px 16px;font-size:17px}
 .breit{margin-top:28px;border-radius:4px;background:#eee9df}
@@ -250,6 +251,7 @@ footer{font-size:14px;color:var(--blass)}
 <h1>supernest</h1>
 <div>
 <p class="lead">Ein Nest aus Holz und Lehm, einen Sommer lang mitten in Schaan. An dem Ort, wo 1941 die Werkstatt der Brüder Hilti begann. Für alles, was kriecht, summt, wächst, und für die Menschen, die zuhören.</p>
+<p class="werden">Etwas ist am Entstehen. Ob das Nest wirklich kommt, ist noch offen.</p>
 <p class="klein">Ein Vorhaben der Hilti Family Foundation mit dem earth HUB der Universität Liechtenstein. Entscheid im Stiftungsrat am 15. April 2027.</p>
 </div>
 </div>
@@ -350,7 +352,7 @@ footer{font-size:14px;color:var(--blass)}
 <div><b>März</b>Pläne, Kosten, Betrieb</div>
 <div><b>15.4.2027</b>Entscheid Stiftungsrat</div>
 </div>
-<p class="lead" style="margin-top:20px">2027 wird geplant. Im Sommer 2028 steht das supernest in Schaan.</p>
+<p class="lead" style="margin-top:20px">2027 wird geplant. Wenn alles gelingt, steht das supernest im Sommer 2028 in Schaan.</p>
 </div>
 <div class="teil" id="kontakt">
 <h2 class="unter">Kontakt und Kooperation</h2>
@@ -404,7 +406,7 @@ const zeit=[
 ['1957','Das Bolzensetzgerät DX 100 kommt auf den Markt'],
 ['2026','Blätterdach: Modell und Ausstellung im November'],
 ['2027','15. April: Entscheid im Stiftungsrat'],
-['2028','Ein Sommer lang: das Nest auf dem Gründungsort','jetzt']
+['2028','Vielleicht: ein Sommer lang das Nest am Gründungsort','jetzt']
 ];
 document.getElementById('zeit').innerHTML=zeit.map(([j,t,c])=>`<li class="${c||''}"><b>${esc(j)}</b><span>${esc(t)}</span></li>`).join('');
 
